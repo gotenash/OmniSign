@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">OmniSign Player</string>
+    <string name="config_title">Configuration OmniSign</string>
+    <string name="hint_server_url">URL du serveur (ex: http://192.168.1.50:3000)</string>
+    <string name="hint_device_id">ID de l\'afficheur (ex: tv-accueil)</string>
+    <string name="hint_api_key">Clé API (API_KEY)</string>
+    <string name="orientation_label">Orientation de l\'écran</string>
+    <string name="btn_save">Enregistrer et démarrer</string>
+    <string name="btn_scan_qr">Scanner un QR Code</string>
+    <string name="btn_clear_cache">Vider le cache local</string>
+    <string name="btn_cancel">Retour au lecteur</string>
+    <string name="notification_channel_name">Synchronisation OmniSign</string>
+    <string name="notification_title">OmniSign Player actif</string>
+    <string name="notification_text">Synchronisation avec le CMS en cours</string>
+</resources>

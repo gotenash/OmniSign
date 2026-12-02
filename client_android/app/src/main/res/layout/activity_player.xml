@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:keepScreenOn="true">
+
+    <WebView
+        android:id="@+id/playerWebView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Écran noir pour la mise en veille logicielle (screen-command: off) -->
+    <View
+        android:id="@+id/standbyOverlay"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#000000"
+        android:visibility="gone" />
+
+    <!-- Zone secrète (5 taps rapides) en haut à gauche pour ouvrir la config sur tablette -->
+    <View
+        android:id="@+id/configHotspot"
+        android:layout_width="88dp"
+        android:layout_height="88dp"
+        android:layout_gravity="top|start"
+        android:background="@android:color/transparent" />
+
+</FrameLayout>
